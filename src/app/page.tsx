@@ -96,7 +96,7 @@ export default function LandingPage() {
         },
       ]}
       buttonAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/empty-cold-season-ski-resorts_482257-76518.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/empty-cold-season-ski-resorts_482257-76518.jpg?_wi=1"
       imageAlt="Warm, inviting interior of ManiQ Lounge nail salon with soft lighting"
       mediaAnimation="opacity"
     />
@@ -163,7 +163,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/nail-care-manicure-process_23-2149130306.jpg",
             imageAlt: "Gel nail application under UV light",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-cold-season-ski-resorts_482257-76518.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-cold-season-ski-resorts_482257-76518.jpg?_wi=2",
           imageAlt: "woman receiving professional manicure",
         },
         {
